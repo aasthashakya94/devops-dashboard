@@ -1,0 +1,35 @@
+# DevOps Dashboard
+
+## 📌 Project Description
+This is a student dashboard web application for tracking:
+- Attendance
+- Assignment submissions
+- Marks (Mid/End/Practical)
+
+## 🚀 Technologies Used
+- Next.js (React Framework)
+- Tailwind CSS
+- Node.js
+
+## ⚙️ Features
+- Login & Registration system
+- Attendance tracking
+- Assignment status (Submitted/Pending)
+- Marks breakdown
+- Feedback submission
+
+## ▶️ How to Run Locally
+1. Install dependencies:
+   npm install
+
+2. Start development server:
+   npm run dev
+
+3. Open:
+   http://localhost:4028
+
+## 🌐 Deployment
+App can be deployed using platforms like Vercel or Rocket AI.
+
+## 👨‍💻 Author
+Aastha Shakya
