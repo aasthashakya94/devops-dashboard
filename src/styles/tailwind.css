@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap');
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  html {
+    font-family: 'DM Sans', sans-serif;
+  }
+  body {
+    background-color: #f3e5f5;
+    color: #1a1a2e;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer utilities {
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+  .card-shadow {
+    box-shadow: 0 2px 16px 0 rgba(142, 36, 170, 0.10), 0 1px 4px 0 rgba(0,0,0,0.06);
+  }
+  .card-shadow-lg {
+    box-shadow: 0 4px 32px 0 rgba(142, 36, 170, 0.13), 0 2px 8px 0 rgba(0,0,0,0.08);
+  }
+}
